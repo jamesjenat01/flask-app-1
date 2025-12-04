@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Home - Measurement Converter{% endblock %}
+{% block content %}
+  <h1 class="mb-4">Measurement Converter</h1>
+  <form method="post" action="{{ url_for('convert_route') }}" class="row g-3">
+    <div class="col-auto">
+      <input name="amount" type="number" step="any" placeholder="Amount" class="form-control" required />
+    </div>
+    <div class="col-auto">
+      <select name="src_unit" class="form-select">
+        <option value="cups">cups</option>
+        <option value="tbsp">tbsp</option>
+        <option value="tsp">tsp</option>
+        <option value="grams">grams</option>
+        <option value="oz">oz</option>
+        <option value="ml">ml</option>
+      </select>
+    </div>
+    <div class="col-auto align-self-center">
+      to
+    </div>
+    <div class="col-auto">
+      <select name="dest_unit" class="form-select">
+        <option value="tbsp">tbsp</option>
+        <option value="cups">cups</option>
+        <option value="tsp">tsp</option>
+        <option value="grams">grams</option>
+        <option value="oz">oz</option>
+        <option value="ml">ml</option>
+      </select>
+    </div>
+    <div class="col-auto">
+      <button type="submit" class="btn btn-primary mb-3">Convert</button>
+    </div>
+  </form>
+{% endblock %}

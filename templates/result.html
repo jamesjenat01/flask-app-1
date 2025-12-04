@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Result - Measurement Converter{% endblock %}
+{% block content %}
+  <h2 class="mb-3">Result</h2>
+  <div class="alert alert-success">
+    {{ amount }} {{ src }} = {{ result }} {{ dst }}
+  </div>
+  <a href="{{ url_for('index') }}" class="btn btn-secondary">Convert again</a>
+{% endblock %}
